@@ -1,0 +1,45 @@
+{
+  "name": "planarity-coloring-game",
+  "version": "1.0.0",
+  "description": "Interactive Planarity and Graph Coloring Game based on Robin J. Wilson's Introduction to Graph Theory",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext js,jsx,ts,tsx",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "d3": "^7.8.5",
+    "framer-motion": "^10.16.4",
+    "lucide-react": "^0.292.0",
+    "react-router-dom": "^6.18.0",
+    "zustand": "^4.4.6"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.37",
+    "@types/react-dom": "^18.2.15",
+    "@types/d3": "^7.4.3",
+    "@vitejs/plugin-react": "^4.1.1",
+    "eslint": "^8.53.0",
+    "eslint-plugin-react": "^7.33.2",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-refresh": "^0.4.4",
+    "prettier": "^3.0.3",
+    "typescript": "^5.2.2",
+    "vite": "^4.5.0"
+  },
+  "keywords": [
+    "graph-theory",
+    "planarity",
+    "graph-coloring",
+    "interactive",
+    "education",
+    "mathematics"
+  ],
+  "author": "Graph Theory Research Project",
+  "license": "MIT"
+} 
